@@ -2,6 +2,21 @@
 
 # NovaSpire Architecture
 
+Official Update from NovaSpire AI
+We apologize for the delayed announcement and the temporary downtime of our page.
+
+NovaSpire AI has just completed one of the largest and most significant upgrades in the history of our platform. Our new cognitive engine (SSI v3.0) has been fully implemented and successfully passed the complete benchmark suite with 14/14 tests verified.
+Before reopening the https://www.novaspire-ai.com/, we must perform essential security checks, stability reviews, and internal evaluations. This is necessary to ensure that the new SSI upgrade operates safely and reliably in production.
+
+You can read more about the upgrade and view the benchmark results here:
+https://pcnorge.no/novaspire/
+
+Thank you for your patience and continued support.
+To celebrate this milestone, we’re sharing one of our signature NovaSpire tracks:
+https://www.youtube.com/watch?v=3Hjp93kAoWQ
+
+— NovaSpire AI Team
+
 ### The Official Architecture of Tobias Østen
 
 **Theories · Architectures · Research · Design Documents**
