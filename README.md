@@ -3,7 +3,7 @@
 # NovaSpire Architecture
 
 Official Update from NovaSpire AI
-We apologize for the delayed announcement and the temporary downtime of our page.
+We apologize for the delayed announcement and the temporary downtime of our Website
 
 NovaSpire AI has just completed one of the largest and most significant upgrades in the history of our platform. Our new cognitive engine (SSI v3.0) has been fully implemented and successfully passed the complete benchmark suite with 14/14 tests verified.
 Before reopening the https://www.novaspire-ai.com/, we must perform essential security checks, stability reviews, and internal evaluations. This is necessary to ensure that the new SSI upgrade operates safely and reliably in production.
